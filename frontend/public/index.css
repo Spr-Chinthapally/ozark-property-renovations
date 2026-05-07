@@ -1,0 +1,4 @@
+#emergent-badge,
+[class*="emergent"] {
+  display: none !important;
+}
